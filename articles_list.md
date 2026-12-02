@@ -1,18 +1,17 @@
-# AI 引擎日报 · 2026-12-01 文章清单
+# AI 引擎日报 · 2026-12-02 文章清单
 
-共 10 条｜中文 0 / 英文 10
+共 9 条｜中文 0 / 英文 9
 
-feed 的 pubDate 统一用本期推送时间（2026-12-01，第 1 条最新），原文发布日期另列在最后一列。
+feed 的 pubDate 统一用本期推送时间（2026-12-02，第 1 条最新），原文发布日期另列在最后一列。
 
 | # | 主题 | 语 | 来源 | 标题 | 正文 | 原文 |
 |---|---|---|---|---|---|---|
-| 1 | AI Native Engine | 英 | arXiv·cs.CV | 光有持久世界状态还不够：MemoRenderer 说流式渲染器只记得「最近」，于是用引擎的法线/实例图做几何对齐记忆 | 36600字 | 2026-11-30 |
-| 2 | AI Native Engine | 英 | arXiv·cs.CV | 世界模型要能「改」才有用：Mundo 把物体与物理属性放进一个可编辑、可执行的场景程序 | 45544字 | 2026-11-30 |
-| 3 | AI Native Engine | 英 | arXiv·cs.CV | 把动作控制塞进视频骨干还不够：FANE 说「和游戏规则保持一致」才是可玩的关键 | 30264字 | 2026-11-30 |
-| 4 | AI Native Engine | 英 | GitHub·AlayaLab | AlayaLab 放出 MeshAxiom-Base 新 checkpoint：面向「可编程世界」的 agent 原生 3D 基 | 5001字 | 2026-11-30 |
-| 5 | AI Rendering | 英 | arXiv·cs.GR | 4D 高斯渲染会「爆点」和闪烁，根因是光栅化近似：4EVER 改成沿射线精确积分椭球 | 33636字 | 2026-11-30 |
-| 6 | AI Rendering | 英 | arXiv·cs.GR | 艺术级网格最怕「破面与洞」：Kiln 用异步流做生成、局部编辑与复杂度显式控制 | 64994字 | 2026-11-30 |
-| 7 | AI Rendering | 英 | arXiv·cs.CV | 贴图已经画好了，还想加自发光：Let It Glow 在不动几何与其它 PBR 贴图的前提下加可控发光 | 34879字 | 2026-11-30 |
-| 8 | AI Rendering | 英 | arXiv·cs.CV | 不用标注也能拆出刚体部件：RICOLA 从 3D 轨迹里发现「哪块是硬的」，并避免过度切分 | 27254字 | 2026-11-30 |
-| 9 | AI Rendering | 英 | arXiv·cs.GR | 「电影感」其实是调色师一个镜头一个镜头校出来的：Film Look Transfer 想让新素材自动对上一部片的调色 | 27777字 | 2026-11-30 |
-| 10 | AI Rendering | 英 | arXiv·cs.GR | 稀疏视图下直接出曲面很难：MeRM 用神经几何 token 做「大网格重建模型」 | 30356字 | 2026-11-30 |
+| 1 | AI Native Engine | 英 | arXiv·cs.CV | 几何代理只告诉「在哪、怎么动」，不告诉「长什么样」：Ref-Renderer 说「首帧+文本」这个假设撑不住了 | 39523字 | 2026-12-01 |
+| 2 | AI Native Engine | 英 | arXiv·cs.CV | WorldCompiler 把两件事分开：一个模块学「这一帧能看到什么」，另一个执行「世界怎么变」 | 15724字 | 2026-12-01 |
+| 3 | AI Native Engine | 英 | arXiv·cs.CV | 轨迹看着对，不等于能推开：Art2Sim 把视频里的人和带关节物体，做成物理上真的能执行的动作 | 28088字 | 2026-12-01 |
+| 4 | AI Native Engine | 英 | arXiv·cs.CV | 别重建整个物理场景：这篇说空间世界模型只需要「对操作有意义的区分」 | 47629字 | 2026-12-01 |
+| 5 | AI Native Engine | 英 | arXiv·cs.CV | 让 agent 靠「玩」把游戏复刻出来：GameRecreationBench 用 100 个开源游戏考这件事 | 84160字 | 2026-12-01 |
+| 6 | AI Rendering | 英 | arXiv·cs.GR | 玉、蜡、皮肤这类半透明材质想改内部散射：JADE 重建「一层壳 + 可编辑散射介质」 | 61320字 | 2026-12-01 |
+| 7 | AI Rendering | 英 | arXiv·cs.GR | 热核纹理每个核只能有一种颜色，高频细节补不回来：Rational Harmonic Textures 让每个核带上分式谐波 | 25990字 | 2026-12-01 |
+| 8 | AI Rendering | 英 | arXiv·cs.CV | 要改动作却没有成对数据：VMEdit 用「代理到真实」的迁移做零样本视频动作编辑 | 32878字 | 2026-12-01 |
+| 9 | AI Rendering | 英 | arXiv·cs.GR | 别再用手写抖动矩阵：Hölder Dither 用等距平行线族的距离构造连续图案，实时出雕版/排线风格 | 60027字 | 2026-12-01 |
