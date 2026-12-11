@@ -1,16 +1,15 @@
-# AI 引擎日报 · 2026-12-10 文章清单
+# AI 引擎日报 · 2026-12-11 文章清单
 
-共 8 条｜中文 0 / 英文 8
+共 7 条｜中文 0 / 英文 7
 
-feed 的 pubDate 统一用本期推送时间（2026-12-10，第 1 条最新），原文发布日期另列在最后一列。
+feed 的 pubDate 统一用本期推送时间（2026-12-11，第 1 条最新），原文发布日期另列在最后一列。
 
 | # | 主题 | 语 | 来源 | 标题 | 正文 | 原文 |
 |---|---|---|---|---|---|---|
-| 1 | AI Native Engine | 英 | Unreal Engine | 7 天把 UE 5.9 搬到浏览器：不造 harness、skills 用得很少，靠的是「一份 agent 能读写的知识库」 | 20372字 | 2026-12-09 |
-| 2 | AI Native Engine | 英 | arXiv·cs.CV | 世界模型到底需要什么记忆：学习式压缩会丢细节与空间一致，免训练选帧又会漏掉后续要用的信息 | 36383字 | 2026-12-09 |
-| 3 | AI Native Engine | 英 | arXiv·cs.CV | 几个人在同一个虚拟世界里动手，一个人改的东西得对后来每位看客都在：Twin-in-the-Loop 用一个共享数字孪生接住状态 | 55722字 | 2026-12-09 |
-| 4 | AI Native Engine | 英 | Unity Blog（via 8 | Unity 6.7 LTS：URP 里不用烘焙光照贴图也能有实时间接弹射光，还带了神经纹理压缩 | 3978字 | 2026-12-09 |
-| 5 | AI Native Engine | 英 | arXiv·cs.CV | 别再「挑几帧存着」或「另训一个编码器」：JanusWorld 让世界生成器自己就是记忆器 | 26687字 | 2026-12-09 |
-| 6 | AI Native Engine | 英 | arXiv·cs.CV | 把 ScanNet++ 全部 1006 个场景重建成「物理可交互孪生」：带实例、部件、关节标注 | 58017字 | 2026-12-09 |
-| 7 | AI Rendering | 英 | AMD GPUOpen | 2500 个观众、每个 2.5 万面，要实时光追：AMD 把「四面体笼」的研究代码开源了，含 2 个 builder + 5 个 | 12631字 | 2026-12-09 |
-| 8 | AI Rendering | 英 | arXiv·cs.GR | 高分辨率 3D 生成贵在「立方增长」：OctGrow 让几何精修与潜变量传输一起在稀疏八叉树上长大 | 70176字 | 2026-12-09 |
+| 1 | AI Native Engine | 英 | Unreal Engine | UE 5.9 正式发布：Unreal MCP 随编辑器自动启动、重启后代理会话还在，代理现在能渲染场景、分析性能、调试玩法、建关 | 2745字 | 2026-12-10 |
+| 2 | AI Native Engine | 英 | arXiv·cs.GR | 让 coding agent 写 Blender 程序来做 real2sim：反馈时找不到错在哪，精修时靠试错猜数值 | 60950字 | 2026-12-10 |
+| 3 | AI Native Engine | 英 | NVIDIA Developer | 让 AI agent 改 OptiX 代码而不改坏：MockOptix 拦截每次 API 调用，不跑 GPU 就能跑单测 | 18651字 | 2026-12-10 |
+| 4 | AI Native Engine | 英 | arXiv·cs.CV | 不是照抄参考动作，而是「改几个属性、其余保留」：EditAnimate 用指令对比来做角色动画 | 35630字 | 2026-12-10 |
+| 5 | AI Rendering | 英 | arXiv·cs.GR | NTC 进引擎有两条路，各有硬伤：这篇做「字节可压缩特征网格」，让它在中等压缩比就能打过 Oodle+BCn | 57118字 | 2026-12-10 |
+| 6 | AI Rendering | 英 | arXiv·cs.CV | 跨视角、跨时间认得出「同一个东西」：Object Anchor 用持久实例 ID 与固定锚点撑起实例中心的生成式视频渲染 | 38961字 | 2026-12-10 |
+| 7 | AI Rendering | 英 | arXiv·cs.GR | 生成出来的网格动不了：LCQRemesh 专补「四边形环边」，眼睛嘴和关节周围那一圈才不会撕裂 | 44485字 | 2026-12-10 |
