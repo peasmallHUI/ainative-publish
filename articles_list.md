@@ -1,15 +1,20 @@
-# AI 引擎日报 · 2026-12-11 文章清单
+# AI 引擎日报 · 2026-12-12 文章清单
 
 共 7 条｜中文 0 / 英文 7
 
-feed 的 pubDate 统一用本期推送时间（2026-12-11，第 1 条最新），原文发布日期另列在最后一列。
+feed 的 pubDate 统一用本期推送时间（2026-12-12，第 1 条最新），原文发布日期另列在最后一列。
 
 | # | 主题 | 语 | 来源 | 标题 | 正文 | 原文 |
 |---|---|---|---|---|---|---|
-| 1 | AI Native Engine | 英 | Unreal Engine | UE 5.9 正式发布：Unreal MCP 随编辑器自动启动、重启后代理会话还在，代理现在能渲染场景、分析性能、调试玩法、建关 | 2745字 | 2026-12-10 |
-| 2 | AI Native Engine | 英 | arXiv·cs.GR | 让 coding agent 写 Blender 程序来做 real2sim：反馈时找不到错在哪，精修时靠试错猜数值 | 60950字 | 2026-12-10 |
-| 3 | AI Native Engine | 英 | NVIDIA Developer | 让 AI agent 改 OptiX 代码而不改坏：MockOptix 拦截每次 API 调用，不跑 GPU 就能跑单测 | 18651字 | 2026-12-10 |
-| 4 | AI Native Engine | 英 | arXiv·cs.CV | 不是照抄参考动作，而是「改几个属性、其余保留」：EditAnimate 用指令对比来做角色动画 | 35630字 | 2026-12-10 |
-| 5 | AI Rendering | 英 | arXiv·cs.GR | NTC 进引擎有两条路，各有硬伤：这篇做「字节可压缩特征网格」，让它在中等压缩比就能打过 Oodle+BCn | 57118字 | 2026-12-10 |
-| 6 | AI Rendering | 英 | arXiv·cs.CV | 跨视角、跨时间认得出「同一个东西」：Object Anchor 用持久实例 ID 与固定锚点撑起实例中心的生成式视频渲染 | 38961字 | 2026-12-10 |
-| 7 | AI Rendering | 英 | arXiv·cs.GR | 生成出来的网格动不了：LCQRemesh 专补「四边形环边」，眼睛嘴和关节周围那一圈才不会撕裂 | 44485字 | 2026-12-10 |
+| 1 | AI Native Engine | 英 | arXiv·cs.CV | 多人世界模型两条路都不对：状态藏在视觉特征里，或交给外部状态模型——DONK 干脆一起生成多视图视频和显式实体状态 | 24329字 | 2026-12-11 |
+| 2 | AI Native Engine | 英 | arXiv·cs.CV | 记忆机制撑不到长时程：生成越长，效果越差——PersistentMem 用「持续的 3D 记忆」来接 | 42591字 | 2026-12-11 |
+| 3 | AI Native Engine | 英 | Unity Blog | 3D 数据准备卡在「缺专家」：Unity 把 Asset Manager / Transformer / Pipeline 都做 | 15124字 | 2026-12-11 |
+| 4 | AI Native Engine | 英 | arXiv·cs.CV | 判断视频是正放还是倒放，模型可能在「作弊」：非对称的编解码伪影残留在嵌入里，成了捷径 | 40609字 | 2026-12-11 |
+| 5 | AI Rendering | 英 | AMD GPUOpen | NTC 最大的坑被正面解决了：AMD 的 AF-NTC 把像素足迹的尺寸/形状/方向喂给解码器，但作者坦白「还没赢过同尺寸 BC | 22441字 | 2026-12-10 |
+| 6 | AI Rendering | 英 | arXiv·cs.GR | 布料仿真里一次小穿插会长成解不开的缠结：EPIC 主张「提前预防」，而不是等打结后再分 | 38016字 | 2026-12-11 |
+
+**延伸阅读**（来自社媒/长文，不占主列表预算）
+
+| # | 来源 | 语 | 标题 | 正文 | 原文 |
+|---|---|---|---|---|---|
+| 7 | arXiv·cs.GR | 英 | 3D 生成的产物「没有结构」：3D Coding 综述主张把空间与动态内容写成可执行程序，而不是网格/辐射场/高斯 | 36584字 | 2026-12-11 |
