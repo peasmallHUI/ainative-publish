@@ -1,16 +1,16 @@
-# AI 引擎日报 · 2026-12-16 文章清单
+# AI 引擎日报 · 2026-12-17 文章清单
 
 共 8 条｜中文 0 / 英文 8
 
-feed 的 pubDate 统一用本期推送时间（2026-12-16，第 1 条最新），原文发布日期另列在最后一列。
+feed 的 pubDate 统一用本期推送时间（2026-12-17，第 1 条最新），原文发布日期另列在最后一列。
 
 | # | 主题 | 语 | 来源 | 标题 | 正文 | 原文 |
 |---|---|---|---|---|---|---|
-| 1 | AI Native Engine | 英 | arXiv·cs.CV | 用生成模型造视频编辑训练数据会「串味」：UE-Edit 换成用 Unreal Engine 渲染，410K 三元组、比 VACE | 46581字 | 2026-12-15 |
-| 2 | AI Native Engine | 英 | arXiv·cs.CV | 世界不该预先造好，而是「走到哪长到哪」：JiT-World 只让 agent 给 2D 框，几何外观运动全交给视频先验 | 40629字 | 2026-12-15 |
-| 3 | AI Native Engine | 英 | arXiv·cs.CV | HiDream Video：coding agent 建可执行环境、连续干预更新持久世界状态，在自建基准上把 62.4 拉到 8 | 56786字 | 2026-12-15 |
-| 4 | AI Native Engine | 英 | arXiv·cs.CV | 前沿模型能把 3D 资产写成程序，小开源模型几乎不行：Dust 说缺的是「结构化的 11 万条数据」，然后 2B–9B 就能一次 | 64785字 | 2026-12-15 |
-| 5 | AI Native Engine | 英 | arXiv·cs.CV | 让 agent 修 3D 程序：没有反馈修好 37.1%，给个「上界判决」能到 85.6%，而零样本 VLM 当裁判反而掉到 2 | 78693字 | 2026-12-15 |
-| 6 | AI Rendering | 英 | AMD GPUOpen | AMD 把 FSR 上采样做成 Unity 开源插件（MIT）：按硬件自动分档——RX 6000 以上走 ML 4.1.2，其他 | 12477字 | 2026-12-15 |
-| 7 | AI Rendering | 英 | arXiv·cs.CV | 各向异性反射难反推，是因为「密度型」神经渲染的表面太糊、法线不稳：ShinySDF 改用可解释的 SDF 表面 | 55858字 | 2026-12-15 |
-| 8 | AI Rendering | 英 | arXiv·cs.GR | 影视预渲染的动作要反复调：Neural Motion Path 用「路径」当动作编辑的界面，改完立刻能看 | 61581字 | 2026-12-15 |
+| 1 | AI Native Engine | 英 | arXiv·cs.CV | 代码是模拟器、视频模型是实时渲染器：CSVR 把 3D 仿真状态投影成粗 RGB，再教因果渲染器把它变清晰，单张 H800 跑到 | 44630字 | 2026-12-16 |
+| 2 | AI Native Engine | 英 | arXiv·cs.CV | 现有影片生成「逐镜头配描述与参考」，剪辑点之间是重建而不是继承：Film World Model 干脆演化一个持久故事世界，每个 | 55694字 | 2026-12-16 |
+| 3 | AI Native Engine | 英 | GitHub·AlayaLab | AlayaVista：从一张图先建 360° 全景先验，然后「维护全景上下文、只精修你选的那个视口」 | 1942字 | 2026-12-16 |
+| 4 | AI Native Engine | 英 | arXiv·cs.CV | 生成的 CAD 装配「看着对」但可能连错、动错：MATE-CAD 用 411 个完整装配 + 2668 个两件装配，把部件重叠与 | 56279字 | 2026-12-16 |
+| 5 | AI Rendering | 英 | arXiv·cs.CV | 光、力学、热要一起算：MELT 从真实视频重建「晒化的冰淇淋」这类热-力-辐射耦合现象，把三者并进 MPM | 39239字 | 2026-12-16 |
+| 6 | AI Rendering | 英 | arXiv·cs.CV | 从几张网络照片飞出平滑镜头：重建方法要密集视角、生成方法会瞎编——WorldTour 想把两边都兜住 | 31747字 | 2026-12-16 |
+| 7 | AI Rendering | 英 | arXiv·cs.GR | 风景照里的水要动起来：SketchFluid 用草图来「画」流体运动，因为流动模式太多、直接生成抓不住 | 46687字 | 2026-12-16 |
+| 8 | AI Rendering | 英 | arXiv·cs.CV | 3D 编辑把引导不加区分地施加到预设视角：哪些视角真和这条指令有关？Pro3D-Editor++ 先重构视角再编辑 | 44302字 | 2026-12-16 |
