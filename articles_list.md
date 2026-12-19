@@ -1,16 +1,16 @@
-# AI 引擎日报 · 2026-12-18 文章清单
+# AI 引擎日报 · 2026-12-19 文章清单
 
 共 8 条｜中文 0 / 英文 8
 
-feed 的 pubDate 统一用本期推送时间（2026-12-18，第 1 条最新），原文发布日期另列在最后一列。
+feed 的 pubDate 统一用本期推送时间（2026-12-19，第 1 条最新），原文发布日期另列在最后一列。
 
 | # | 主题 | 语 | 来源 | 标题 | 正文 | 原文 |
 |---|---|---|---|---|---|---|
-| 1 | AI Native Engine | 英 | arXiv·cs.CV | agent 不只是写世界的代码，还要负责看它、改它：AuraWorld 用「评审能力」反过来训自己的渲染器 | 64438字 | 2026-12-17 |
-| 2 | AI Native Engine | 英 | GitHub·AlayaLab | 给一堆带 3D 框的实例图，造出「几百个物体组成」的组合式网格：AlayaLab 的 WorldSculpt（371 stars | 5690字 | 2026-12-17 |
-| 3 | AI Native Engine | 英 | arXiv·cs.GR | 把 2D 表演变成可编程对象：Vibe-Anime Engine 让渲染与空间查询读「同一份快照」，还真的产出了 11 部短片  | 53951字 | 2026-12-17 |
-| 4 | AI Native Engine | 英 | arXiv·cs.CV | 动作生成的监督一直定义在 3D 运动空间里，与「渲染出来好不好看」错位：这篇把动作渲染成视频，用感知奖励做后训练 | 34335字 | 2026-12-17 |
-| 5 | AI Rendering | 英 | arXiv·cs.GR | 别把纹理和光照当两张贴图查：Inferred Shading 用 GPU 的 object/primitive ID 喂给网络， | 29874字 | 2026-12-17 |
-| 6 | AI Rendering | 英 | arXiv·cs.GR | 雕刻别每次微调网络：RT-Sculpt 把每一笔写成「局部残差」，老的累积进稀疏位移缓存，于是实时 | 14117字 | 2026-12-17 |
-| 7 | AI Rendering | 英 | arXiv·cs.GR | 实时视频驱动光照的采样瓶颈：LeafAlias 用预算化四叉树 + alias 表，省掉每帧密集 CDF，RMSE 降 9–53 | 65465字 | 2026-12-17 |
-| 8 | AI Rendering | 英 | arXiv·cs.GR | 3D 材质想「点一下选中整片同材质的表面」：这篇用逆渲染出的 base color/金属度/粗糙度做分组，跨视角一致地改 | 39615字 | 2026-12-17 |
+| 1 | AI Native Engine | 英 | arXiv·cs.CV | 世界生成的四大流派各用各的指标，根本没法比：WorldAtlas 用 5000 个规范 + 一套「下一状态协议」把它们放进同一张 | 57120字 | 2026-12-18 |
+| 2 | AI Native Engine | 英 | arXiv·cs.CV | 不预测像素，预测「东西会在 3D 哪里、动多快、什么时候撞」：PhyState 发现「感知好 ≠ 预测好」，4D 监督比 RGB | 26043字 | 2026-12-18 |
+| 3 | AI Native Engine | 英 | arXiv·cs.CV | 探索世界别一帧一帧往外推（误差会累积）：Panode 改成在「全景节点」上长，每个节点出 360° RGB-D 再提进 3D 高 | 32402字 | 2026-12-18 |
+| 4 | AI Native Engine | 英 | arXiv·cs.CV | 「我之前动过它」这件事，世界模型记不记得住：LotusTea-Bench 用两阶段把「没被揭示」和「记错状态」分开判 | 31874字 | 2026-12-18 |
+| 5 | AI Rendering | 英 | JCGT | 均匀网格碰撞检测的格子该多大？JCGT 这篇给出闭式规则：从粒子分布的「关联维数」直接算，不用手调也不用运行时搜 | 50430字 | 2026-12-17 |
+| 6 | AI Rendering | 英 | arXiv·cs.CV | 什么时候可以「预测」而不是「重算」：DARC 在 Jetson 上把视频世界模型加速 2.4–3.0 倍，能耗降 59–70% | 27888字 | 2026-12-18 |
+| 7 | AI Rendering | 英 | arXiv·cs.GR | 曲面参数化卡在「CPU 直接分解太贵、GPU matrix-free 收敛太慢」：NePO 用小网格上训出的学习型多重网格优化器 | 36085字 | 2026-12-18 |
+| 8 | AI Rendering | 英 | arXiv·cs.GR | SDS 出来的 3D 总是过平滑、跨视角不一致：E-SDS 在预训练 VAE 里学一个「视角对齐的能量 critic」 | 3461字 | 2026-12-18 |
