@@ -1,16 +1,16 @@
-# AI 引擎日报 · 2026-12-30 文章清单
+# AI 引擎日报 · 2026-12-31 文章清单
 
 共 8 条｜中文 0 / 英文 8
 
-feed 的 pubDate 统一用本期推送时间（2026-12-30，第 1 条最新），原文发布日期另列在最后一列。
+feed 的 pubDate 统一用本期推送时间（2026-12-31，第 1 条最新），原文发布日期另列在最后一列。
 
 | # | 主题 | 语 | 来源 | 标题 | 正文 | 原文 |
 |---|---|---|---|---|---|---|
-| 1 | AI Native Engine | 英 | arXiv·cs.CV | 把流式世界模型的蒸馏「同质化」：Relay Forcing 先在学生的流式体制里训一个 relay 教师（双向看 sink +  | 30647字 | 2026-12-29 |
-| 2 | AI Native Engine | 英 | arXiv·cs.CV | 镜头移开，倒水就停了、还幻觉出第二个杯子：Evo4D 把世界写成 Blender 里可执行的 4D 场景程序，让 coding  | 85749字 | 2026-12-29 |
-| 3 | AI Native Engine | 英 | arXiv·cs.CV | 一句提示要造出「能走、能碰、能改」的交互式 3D 世界：WorldClaw 2.0 用多 agent——先写共享世界脚本、铺地形 | 33379字 | 2026-12-29 |
-| 4 | AI Native Engine | 英 | arXiv·cs.GR | 「渲染好看」不等于「活干成了」：BlenderWorks 用 67 个来自工程图纸 / 手册 / 专利的任务 + 505 条可执 | 53589字 | 2026-12-29 |
-| 5 | AI Rendering | 英 | arXiv·cs.GR | 别让 token 绑在三角面上：LaRenderer 把场景升到一个紧凑的稀疏体素潜体积（表面几何 + PBR 材质 + 局部发 | 60269字 | 2026-12-29 |
-| 6 | AI Rendering | 英 | arXiv·cs.GR | 照片上学的视觉先验能搬到蒙特卡洛去噪吗：DEYES 把 DINOv3 ConvNeXt 的特征读成多尺度核金字塔，用非负权重滤线 | 54692字 | 2026-12-29 |
-| 7 | AI Rendering | 英 | arXiv·cs.CV | 发 1080p 视频只用 1 kbps：这套叫「动作驱动生成式传输」——发送方只发稀疏 RGB 关键帧 + 压缩的深度序列（当「 | 36595字 | 2026-12-29 |
-| 8 | AI Rendering | 英 | arXiv·cs.GR | 求解器自己的优化历史还没被用尽：TriDO 把「当前梯度、过去梯度、过去更新」当三个 token，让每个顶点先用交叉视角注意力读 | 19633字 | 2026-12-29 |
+| 1 | AI Native Engine | 英 | arXiv·cs.CV | 代码到视频别再「先用引擎渲一遍代理」：PROFIT 把 3D 场景代码直接编译成逐帧几何 / 属性 / 地面栅格，用 3D 编码 | 22170字 | 2026-12-30 |
+| 2 | AI Native Engine | 英 | arXiv·cs.CV | 让 LLM 直接写 Python 算出 RGB 帧——不要物理引擎、不要 3D 渲染器、也不要扩散模型：PixelWorld 用 | 40309字 | 2026-12-30 |
+| 3 | AI Native Engine | 英 | arXiv·cs.GR | 一句文本造「能自由探索的动态 3D 世界」：VividWorld 让多 agent 先做主题调研、写一份共享世界规格（构图 /  | 40879字 | 2026-12-30 |
+| 4 | AI Native Engine | 英 | arXiv·cs.CV | 在表征空间里预测可以随便丢细节，但「丢的正好是决定成败的那个细节」时决策就错了：JEPA's Last Exam 用 6 领域  | 32069字 | 2026-12-30 |
+| 5 | AI Rendering | 英 | arXiv·cs.GR | 把 CG 的打光自由搬进实拍视频：LumiField 用一张统一的「光层」——单位反照率朗伯面的出射漫射辐射度 E/π——让光的 | 26537字 | 2026-12-30 |
+| 6 | AI Rendering | 英 | arXiv·cs.GR | 对椭圆型 PDE，远处或遮挡的结构能通过全局传播影响你问的那一点——「看得见才重要」不够用：这篇给 Walk on Sphere | 39959字 | 2026-12-30 |
+| 7 | AI Rendering | 英 | arXiv·cs.CV | 「权重近似误差小」不等于「图质量好」：把扩散 U-Net 的 3×3 核投影到低维子空间、不重训直接出图——主成分给出最小误差， | 33993字 | 2026-12-30 |
+| 8 | AI Rendering | 英 | arXiv·cs.GR | 带骨骼绑定的动画，生成出的动作序列常有自交与穿模：Proxyboros 在网格空间修复与骨骼空间姿态适配之间交替——先在「独立修 | 45716字 | 2026-12-30 |
